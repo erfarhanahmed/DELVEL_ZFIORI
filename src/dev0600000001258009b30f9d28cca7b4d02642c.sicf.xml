@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SICF" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <URL>/sap/opu/odata/sap/DEV060000000125/</URL>
+   <ICFSERVICE>
+    <ICF_NAME>DEV060000000125</ICF_NAME>
+    <ORIG_NAME>DEV060000000125</ORIG_NAME>
+    <ICFALTNME>MM_IM_INV_TURNOVR_ANLYS_SRV</ICFALTNME>
+    <ICFALTNME_ORIG>mm_im_inv_turnovr_anlys_srv</ICFALTNME_ORIG>
+   </ICFSERVICE>
+   <ICFDOCU>
+    <ICF_NAME>DEV060000000125</ICF_NAME>
+    <ICF_LANGU>E</ICF_LANGU>
+    <ICF_DOCU>MM_IM_INV_TURNOVR_ANLYS_SRV</ICF_DOCU>
+   </ICFDOCU>
+   <ICFHANDLER_TABLE>
+    <ICFHANDLER>
+     <ICF_NAME>DEV060000000125</ICF_NAME>
+     <ICFORDER>01</ICFORDER>
+     <ICFTYP>A</ICFTYP>
+     <ICFHANDLER>/IWFND/CL_SODATA_HTTP_HANDLER</ICFHANDLER>
+    </ICFHANDLER>
+   </ICFHANDLER_TABLE>
+  </asx:values>
+ </asx:abap>
+</abapGit>
